@@ -27,8 +27,8 @@ the expensive outcome.
 
 ## What's enabled org-wide
 
-- **Secret scanning with push protection** — blocks commits containing recognized
-  credential patterns before they reach the server.
+- **Credential file rule** — blocks pushes that contain private keys, certificates,
+  keystores or `.env` files. `.env.example` and `.env.sample` are allowed.
 - **Dependabot alerts and security updates** — vulnerable dependencies get flagged
   and patched automatically where possible.
 - **Private vulnerability reporting** — on all repos.
