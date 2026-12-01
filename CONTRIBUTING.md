@@ -83,8 +83,8 @@ Without these answers, only one person can maintain the repo.
 
 ## Secrets
 
-Never commit them. Push protection blocks known credential patterns, and a ruleset blocks
-key, certificate and `.env` files.
+Never commit them. A ruleset blocks key, certificate and `.env` files. It checks file names,
+not contents, so read your diff for secrets before you push.
 
 If a secret gets through: **rotate it first, then clean the history.** Rotating it is the
 fix. Removing it from git is cleanup. Deleting the commit doesn't help once a credential
