@@ -86,6 +86,11 @@ Without these answers, only one person can maintain the repo.
 Never commit them. A ruleset blocks key, certificate and `.env` files. It checks file names,
 not contents, so read your diff for secrets before you push.
 
+Known exception: org admins can push past that ruleset. GitHub only allows an "always"
+bypass on push rules, not "through a pull request" like our other rules, so the admin
+bypass stays on. If GitHub tells you a push went past the rule, stop and check the files
+before you go on: treat it as a possible secret leak until you know it isn't.
+
 If a secret gets through: **rotate it first, then clean the history.** Rotating it is the
 fix. Removing it from git is cleanup. Deleting the commit doesn't help once a credential
 has been on GitHub's servers.
